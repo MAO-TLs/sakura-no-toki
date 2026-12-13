@@ -1,0 +1,42 @@
+Sakura no Toki | MAO English patch v1.0.0
+Japanese Windows standard edition, Ver1.0.0
+
+1. Quit the game. Back up your saves and extract this ZIP to a temporary folder.
+2. Find the installed folder containing sakuranotoki.exe, sakuranotoki.pfs
+   and its .000, .001 and .002 parts. Leave the original files in place.
+3. If sakuranotoki.pfs.502 already exists, back it up outside the game folder.
+   Copy only sakuranotoki.pfs.502 from this ZIP beside sakuranotoki.exe.
+4. Start the game normally. Check the title menu for English labels.
+   Under Wine, fully quit and relaunch the game from the same installation.
+
+Updating or removing
+Close the game. Move the MAO .502 file out of the game directory. To update,
+put the newer .502 in its place. To uninstall, restore any .502 you backed up.
+Keep the original archives, movies and your saves.
+
+Troubleshooting
+If the menu remains Japanese, check the full file extension and directory.
+Make sure the patch is beside the executable, outside any extra ZIP subfolder.
+Check for conflicting unofficial patches. Try a new line after loading an old
+save, since previously displayed text can be stored with the save.
+The ZIP contains no launcher, original game, fonts or replacement movies.
+The patch requires a working installation of the Japanese game.
+
+Compatibility
+Tested under Wine on macOS with an alternate launcher. The stock executable
+still needs a Windows test.
+
+If preview images are black under Wine, select D9VK (DXVK for Direct3D 9)
+for this game if your Wine launcher provides it. Restart and save to a new
+slot to check the preview. Existing black PNGs will stay black until a new
+thumbnail is written. The original Japanese game showed the same behavior
+in our Wine test. The save data and text previews still worked.
+
+Checksums
+Compare the patch hash with SHA256SUMS.txt from the extracted ZIP.
+PowerShell   Get-FileHash .\sakuranotoki.pfs.502 -Algorithm SHA256
+macOS        shasum -a 256 sakuranotoki.pfs.502
+
+Report problems to mao-tls@proton.me with the patch version, operating system
+and a screenshot or reader link. Please mark any story details as spoilers.
+MAO Translations | Unofficial, noncommercial English fan translation.
