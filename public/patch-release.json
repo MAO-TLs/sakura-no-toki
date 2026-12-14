@@ -1,12 +1,12 @@
 {
-  "version": "1.0.0",
-  "filename": "Sakura_no_Toki_MAO_English_v1.0.0.zip",
-  "sha256": "eb98ffed22654d79cb33a0959c961bb7b403bc7f27179fec4f1cf0ac3f2609c2",
-  "size": 570051097,
-  "patchSha256": "696a44059224f6b2d08f6934965bfbfb3ccb29f484e70f15d85968e37ededf61",
-  "patchSize": 570048399,
-  "scripts": 256,
-  "lines": 48658,
-  "choiceBlocks": 13,
-  "images": 246
+ "version": "1.0.1",
+ "filename": "Sakura_no_Toki_MAO_English_v1.0.1.zip",
+ "sha256": "b21335e807a733c48d03a03a85dbc318884ef31b7a769917a7f8a6bc9efc8fba",
+ "size": 570059856,
+ "patchSha256": "3eb82ad197f3278b904f50019eaf9923d432b8e83720e8d443a2b3ef230970f7",
+ "patchSize": 570056640,
+ "scripts": 256,
+ "lines": 48658,
+ "choiceBlocks": 13,
+ "images": 246
 }
