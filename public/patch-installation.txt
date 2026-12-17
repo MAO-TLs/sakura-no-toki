@@ -1,4 +1,4 @@
-Sakura no Toki | MAO English patch v1.0.1
+Sakura no Toki | MAO English patch v1.0.2
 Japanese Windows standard edition, Ver1.0.0
 
 1. Quit the game. Back up your saves and extract this ZIP to a temporary folder.
@@ -41,7 +41,5 @@ Report problems to mao-tls@proton.me with the patch version, operating system
 and a screenshot or reader link. Please mark any story details as spoilers.
 MAO Translations | Unofficial, noncommercial English fan translation.
 
-Changes in v1.0.1
-This update revises 443 lines in the English patch and bilingual reader. It restores the original dialogue height, matches the backlog text to the dialogue box, and keeps long speaker labels clear of the replay button. Longer messages continue in the next box. It also corrects speaker labels, recurring terminology, omitted phrases, emphasis and vocal reactions.
-
-Targeted Wine checks covered dialogue pagination and backlog font settings. No full playthrough or native Windows test was performed.
+Changes in v1.0.2
+This update revises 36 lines in the game and bilingual reader. It restores recurring phrasing, distinguishes ukiyo-e from the woodblock technique, and corrects capitalization and model names. It also fixes the overlap between the English menu lettering and the foreground in all 25 affected illustrations, including the enlarged versions.
