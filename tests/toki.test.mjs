@@ -62,5 +62,5 @@ test('search and links preserve line zero and script selection',()=>{
 test('the credits show the three MAO translation roles in order',()=>{
  const block=read('index.html').match(/<dl class="credits">([\s\S]*?)<\/dl>/)[1];
  assert.deepEqual([...block.matchAll(/<dt>([^<]+)<\/dt><dd>([^<]+)<\/dd>/g)].map(m=>m.slice(1)),
-   [['Project Lead','MAO'],['Translator','GPT-6.3 Astra'],['Special Thanks','gambs']]);
+   [['Project Lead','MAO'],['Translator','GPT-6.3 Astra'],['Special Thanks','The People']]);
 });
