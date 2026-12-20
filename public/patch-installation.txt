@@ -1,4 +1,4 @@
-Sakura no Toki | MAO English patch v1.0.3
+Sakura no Toki | MAO English patch v1.0.4
 Japanese Windows standard edition, Ver1.0.0
 
 1. Quit the game. Back up your saves and extract this ZIP to a temporary folder.
@@ -41,5 +41,5 @@ Report problems to mao-tls@proton.me with the patch version, operating system
 and a screenshot or reader link. Please mark any story details as spoilers.
 MAO Translations | Unofficial, noncommercial English fan translation.
 
-Changes in v1.0.3
-Corrects 58 lowercase sentence starts across 50 lines in the game and bilingual reader. The wording and punctuation are unchanged.
+Changes in v1.0.4
+Reletters the tavern posters and menus across all 33 illustrations, including the close-up. Restores missing menu items and prices and keeps the lettering behind the foreground artwork. No script, interface or save format changes.
