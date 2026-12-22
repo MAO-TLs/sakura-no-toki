@@ -37,7 +37,7 @@ Compare the patch hash with SHA256SUMS.txt from the extracted ZIP.
 PowerShell   Get-FileHash .\sakuranotoki.pfs.502 -Algorithm SHA256
 macOS        shasum -a 256 sakuranotoki.pfs.502
 
-Report problems to mao-tls@proton.me with the patch version, operating system
+Report problems to maotranslations@gmail.com with the patch version, operating system
 and a screenshot or reader link. Please mark any story details as spoilers.
 MAO Translations | Unofficial, noncommercial English fan translation.
 
