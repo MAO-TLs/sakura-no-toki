@@ -1,4 +1,4 @@
-Sakura no Toki | MAO English patch v1.0.5
+Sakura no Toki | MAO English patch v1.0.6
 Japanese Windows standard edition, Ver1.0.0
 
 1. Quit the game. Back up your saves and extract this ZIP to a temporary folder.
@@ -41,5 +41,5 @@ Report problems to maotranslations@gmail.com with the patch version, operating s
 and a screenshot or reader link.
 MAO Translations | Unofficial, noncommercial English fan translation.
 
-Changes in v1.0.5
-Fixes Japanese lettering appearing over the English grill menus during all seven transition frames. No script, interface, or save format changes.
+Changes in v1.0.6
+Fixes Japanese lettering showing through the English menu slips in an additional scene. Includes the v1.0.5 fix for all seven grill menu transition frames. No script, interface, or save format changes.
